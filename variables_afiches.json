@@ -1,0 +1,1139 @@
+{
+  "definiciones": {
+    "v_11_presencia_bandera_argentina": "Dicotómica (1/0): Presencia explícita de una bandera argentina o franjas celestes y blancas con la intención evidente de representar el símbolo nacional. Hipótesis: Los afiches peronistas suelen apelar a una simbología nacionalista más marcada y directa que los de la oposición.",
+    "v_12_uso_fotografia_blanco_y_negro": "Dicotómica (1/0): El afiche está diseñado exclusivamente en escala de grises. Hipótesis: La estética de blanco y negro es frecuentemente utilizada en contextos de movilización militante o piezas de 'comunicación de denuncia', predominante en afiches peronistas de épocas electorales de alta tensión o en el radicalismo histórico.",
+    "v_13_cantidad_de_candidatos_retratados": "Cuantitativa: Cantidad de personas con nombre y cargo retratadas en el afiche. Hipótesis: Los afiches peronistas suelen centrarse en la figura del conductor o la fórmula, mientras que los afiches de alianzas más plurales o heterogéneas tienden a retratar a múltiples candidatos para demostrar coalición.",
+    "v_14_referencia_a_la_justicia_social": "Dicotómica (1/0): El afiche incluye palabras relacionadas con derechos sociales, pobreza, desocupación, trabajadores o bienestar general. Hipótesis: Es una variable altamente discriminante ya que el eje discursivo de la 'justicia social' es la piedra angular de la narrativa peronista frente a discursos centrados en la 'eficiencia', 'cambio' o 'institucionalidad'."
+  },
+  "formula": "Peronista ~ v_11_presencia_bandera_argentina + v_12_uso_fotografia_blanco_y_negro + v_13_cantidad_de_candidatos_retratados + v_14_referencia_a_la_justicia_social",
+  "datos": [
+    {
+      "ID": "f09_11",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f01_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f01_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f01_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f01_5",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_5",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_6",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f04_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f05_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f06_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f06_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f06_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f09_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_7",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_8",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_9",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_10",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_6",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f11_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f12_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f13_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f14_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f14_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f15_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f15_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f15_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f15_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f15_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f15_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f16_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f17_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f17_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f17_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f17_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f18_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f19_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f19_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f21_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f22_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f22_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f22_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f22_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f23_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f23_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 4,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f23_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f23_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f24_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f24_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f25_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f25_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f25_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f25_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f25_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f25_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f25_7",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f26_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f27_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f28_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f28_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f28_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f28_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f28_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f28_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f29_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 6,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f29_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f29_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f29_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f30_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f33_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f33_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f33_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f33_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f34_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_6",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_7",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_8",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f34_9",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f34_10",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_11",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f34_12",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f35_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f35_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f35_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_3",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_5",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_6",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_7",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_8",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f36_9",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_10",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 0,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_11",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_12",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_13",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_14",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_15",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_16",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f36_17",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_18",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f36_19",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f37_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f37_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f37_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f37_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f37_5",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 4,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f38_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f01_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f02_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f03_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f04_2",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 1,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f06_4",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f07_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f08_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 3,
+      "v_14_referencia_a_la_justicia_social": 1
+    },
+    {
+      "ID": "f09_3",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f09_4",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f10_5",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f31_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f31_2",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 1,
+      "v_13_cantidad_de_candidatos_retratados": 1,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f32_1",
+      "Peronista": 0,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    },
+    {
+      "ID": "f20_1",
+      "Peronista": 1,
+      "v_11_presencia_bandera_argentina": 0,
+      "v_12_uso_fotografia_blanco_y_negro": 0,
+      "v_13_cantidad_de_candidatos_retratados": 2,
+      "v_14_referencia_a_la_justicia_social": 0
+    }
+  ]
+}

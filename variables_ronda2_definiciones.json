@@ -1,0 +1,9 @@
+{
+  "definiciones": {
+    "v_11_presencia_bandera_argentina": "Dicotómica (1/0): Presencia explícita de una bandera argentina o franjas celestes y blancas con la intención evidente de representar el símbolo nacional. Hipótesis: Los afiches peronistas suelen apelar a una simbología nacionalista más marcada y directa que los de la oposición.",
+    "v_12_uso_fotografia_blanco_y_negro": "Dicotómica (1/0): El afiche está diseñado exclusivamente en escala de grises. Hipótesis: La estética de blanco y negro es frecuentemente utilizada en contextos de movilización militante o piezas de 'comunicación de denuncia', predominante en afiches peronistas de épocas electorales de alta tensión o en el radicalismo histórico.",
+    "v_13_cantidad_de_candidatos_retratados": "Cuantitativa: Cantidad de personas con nombre y cargo retratadas en el afiche. Hipótesis: Los afiches peronistas suelen centrarse en la figura del conductor o la fórmula, mientras que los afiches de alianzas más plurales o heterogéneas tienden a retratar a múltiples candidatos para demostrar coalición.",
+    "v_14_referencia_a_la_justicia_social": "Dicotómica (1/0): El afiche incluye palabras relacionadas con derechos sociales, pobreza, desocupación, trabajadores o bienestar general. Hipótesis: Es una variable altamente discriminante ya que el eje discursivo de la 'justicia social' es la piedra angular de la narrativa peronista frente a discursos centrados en la 'eficiencia', 'cambio' o 'institucionalidad'."
+  },
+  "formula": "Peronista ~ v_11_presencia_bandera_argentina + v_12_uso_fotografia_blanco_y_negro + v_13_cantidad_de_candidatos_retratados + v_14_referencia_a_la_justicia_social"
+}

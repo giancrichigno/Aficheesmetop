@@ -10,3 +10,6 @@ guia_codigo.html
 # Archivos temporales de Jupyter y Python
 .ipynb_checkpoints/
 __pycache__/
+
+# Archivo auxiliar para retomar la definicion de la ronda 3
+variables_ronda3_progreso.json
